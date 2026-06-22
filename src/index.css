@@ -1,0 +1,32 @@
+@import "tailwindcss";
+@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #020617;
+  color: white;
+  font-family: Inter, sans-serif;
+}
+
+.section {
+  max-width: 1200px;
+  margin: auto;
+  padding: 100px 20px;
+}
+
+.gradient {
+  background: linear-gradient(
+      135deg,
+      #38bdf8,
+      #8b5cf6
+  );
+  -webkit-background-clip: text;
+  color: transparent;
+}
